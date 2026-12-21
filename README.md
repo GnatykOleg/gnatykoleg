@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Oleg Full-Stack developer ✌</h1>
+<h1 align="center">Hi there, I'm Full-Stack developer ✌</h1>
 
 <h2 align="center">My tech stack ⬇</h2>
 
